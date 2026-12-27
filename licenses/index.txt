@@ -1,2 +1,1 @@
 # Add one exact .lic filename per line; lines starting with # or ; are ignored.
-Aakash_TLSM-5282-1142-70C4-177F.lic
