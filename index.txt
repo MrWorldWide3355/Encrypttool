@@ -1,0 +1,1 @@
+# Add one exact .lic filename per line; lines starting with # or ; are ignored.
